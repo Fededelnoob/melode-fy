@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicCifra 🎶</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fade">
+
+  <header>
+    <div class="logo" onclick="window.location.href='index.html'">
+      <img src="https://ia801206.us.archive.org/26/items/design-sem-nome-removebg-preview/Design_sem_nome-removebg-preview.png" alt="Logo do site">
+      <h1>MelodeFy</h1>
+    </div>
+    <nav>
+      <a href="#" class="active">Início</a>
+      <a href="#">Cifras</a>
+      <a href="#">Artistas</a>
+      <a href="#">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Toque e aprenda suas músicas favoritas!!!</h2>
+
+    <div class="grid">
+      <div class="card" onclick="window.location.href='musica.html'">
+        <img src="https://m.media-amazon.com/images/I/71S+pVtElbL._UF1000,1000_QL80_.jpg" alt="Retrato pra Iaia - Los Hermanos">
+        <h3>Retrato pra Iaia - Los Hermanos</h3>
+        <div class="overlay">
+          <div class="player">
+            <button class="play-btn" id="playButton">▶</button>
+            <audio id="creepAudio">
+              <source src="https://ia903108.us.archive.org/4/items/los-hermanos-retrato-pra-laia-los-hermanos-youtube/Los%20hermanos%20-%20Retrato%20pra%20lai%C3%A1%20-%20Los%20Hermanos%20%28youtube%29.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+          <pre class="cifra">
+E7M     Db7      Gbm7         B7
+Iaiá se eu peco é na vontade
+E7M      Db7    Gbm7       B7
+De Ter um amor de verdade
+          </pre>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-images.dzcdn.net/images/cover/2675a9277dfabb74c32b7a3b2c9b0170/1900x1900-000000-81-0-0.jpg" alt="Imagine - John Lennon">
+        <h3>Imagine - John Lennon</h3>
+        <div class="overlay">
+          <div class="player">
+            <button class="play-btn">▶</button>
+          </div>
+          <pre class="cifra">
+C        Cmaj7  F
+Imagine there's no heaven
+          </pre>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2019/09/cbf214b-capa-hotel-california-1024x1016.jpg" alt="Hotel California - Eagles">
+        <h3>Hotel California - Eagles</h3>
+        <div class="overlay">
+          <div class="player">
+            <button class="play-btn">▶</button>
+          </div>
+          <pre class="cifra">
+Bm  F#  A  E
+On a dark desert highway
+          </pre>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://m.media-amazon.com/images/I/A1gQX6D0upL._UF1000,1000_QL80_.jpg" alt="Wonderwall - Oasis">
+        <h3>Wonderwall - Oasis</h3>
+        <div class="overlay">
+          <div class="player">
+            <button class="play-btn">▶</button>
+          </div>
+          <pre class="cifra">
+Em7  G  Dsus4  A7sus4
+Today is gonna be the day
+          </pre>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const playButton = document.getElementById('playButton');
+    const creepAudio = document.getElementById('creepAudio');
+
+    playButton.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (creepAudio.paused) {
+        creepAudio.play();
+        playButton.textContent = '⏸';
+      } else {
+        creepAudio.pause();
+        playButton.textContent = '▶';
+      }
+    });
+  </script>
+
+</body>
+</html>
